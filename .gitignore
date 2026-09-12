@@ -1,0 +1,14 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+.claude/
+assessment/
+reference/
+qa/
+courseware/assets/
+**/__pycache__/
+*.py[cod]
+*.zip
+*.tar
+*.tar.gz

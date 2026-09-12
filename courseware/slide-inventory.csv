@@ -1,0 +1,416 @@
+slide,title,anchor
+1,Google Professional Machine Learning Engineer Training,ADMIN
+2,Digital Attendance (TRAQOM),ADMIN
+3,About the Trainer — Template,ADMIN
+4,About the Trainer — Dr Alfred Ang,ADMIN
+5,Learner Context Map,ADMIN
+6,Ground Rules,ADMIN
+7,Download Course Materials,ADMIN
+8,Course Facts,ADMIN
+9,TSC Knowledge — K1 to K9,ADMIN
+10,TSC Abilities — A1 to A5,ADMIN
+11,Learning Outcomes,ADMIN
+12,Google PMLE exam domains,EVIDENCE
+13,Four-Day Technical Journey,ADMIN
+14,Google Cloud Workspace Control Boundary,ADMIN
+15,Briefing for Assessment,ADMIN
+16,Final Assessment,ADMIN
+17,Assessment Flow,ARCH
+18,Practice Exam Portal,ADMIN
+19,Domain 1: Architecting low-code AI solutions,ADMIN
+20,BigQuery ML model selection — mechanism map,ARCH
+21,BigQuery ML model selection — service decision matrix,MODEL
+22,BigQuery ML model selection — runnable configuration,CODE
+23,BigQuery ML model selection — metric evidence,FORMULA
+24,BigQuery ML model selection — failure diagnosis,EVIDENCE
+25,BigQuery ML model selection — evidence chain,EVIDENCE
+26,BigQuery ML model selection — exam decision,CASE
+27,Activity 03 evidence — Train and Evaluate a BigQuery ML Churn Model,EVIDENCE
+28,AutoML tabular workflow — mechanism map,ARCH
+29,AutoML tabular workflow — service decision matrix,MODEL
+30,AutoML tabular workflow — runnable configuration,CODE
+31,AutoML tabular workflow — metric evidence,FORMULA
+32,AutoML tabular workflow — failure diagnosis,EVIDENCE
+33,AutoML tabular workflow — evidence chain,EVIDENCE
+34,AutoML tabular workflow — exam decision,CASE
+35,Activity 04 evidence — Design an AutoML Tabular Experiment,EVIDENCE
+36,Google Cloud AI APIs — mechanism map,ARCH
+37,Google Cloud AI APIs — service decision matrix,MODEL
+38,Google Cloud AI APIs — runnable configuration,CODE
+39,Google Cloud AI APIs — metric evidence,FORMULA
+40,Google Cloud AI APIs — failure diagnosis,EVIDENCE
+41,Google Cloud AI APIs — evidence chain,EVIDENCE
+42,Google Cloud AI APIs — exam decision,CASE
+43,Activity 05 evidence — Compare Pretrained Google Cloud AI APIs,EVIDENCE
+44,Model Garden and foundation model selection — mechanism map,ARCH
+45,Model Garden and foundation model selection — service decision matrix,MODEL
+46,Model Garden and foundation model selection — runnable configuration,CODE
+47,Model Garden and foundation model selection — metric evidence,FORMULA
+48,Model Garden and foundation model selection — failure diagnosis,EVIDENCE
+49,Model Garden and foundation model selection — evidence chain,EVIDENCE
+50,Model Garden and foundation model selection — exam decision,CASE
+51,Activity 02 evidence — Draft an ML Architecture Decision Record,EVIDENCE
+52,Gemini tuning with BigQuery — mechanism map,ARCH
+53,Gemini tuning with BigQuery — service decision matrix,MODEL
+54,Gemini tuning with BigQuery — runnable configuration,CODE
+55,Gemini tuning with BigQuery — metric evidence,FORMULA
+56,Gemini tuning with BigQuery — failure diagnosis,EVIDENCE
+57,Gemini tuning with BigQuery — evidence chain,EVIDENCE
+58,Gemini tuning with BigQuery — exam decision,CASE
+59,Activity 04 evidence — Design an AutoML Tabular Experiment,EVIDENCE
+60,Prompt and context engineering — mechanism map,ARCH
+61,Prompt and context engineering — service decision matrix,MODEL
+62,Prompt and context engineering — runnable configuration,CODE
+63,Prompt and context engineering — metric evidence,FORMULA
+64,Prompt and context engineering — failure diagnosis,EVIDENCE
+65,Prompt and context engineering — evidence chain,EVIDENCE
+66,Prompt and context engineering — exam decision,CASE
+67,Activity 02 evidence — Draft an ML Architecture Decision Record,EVIDENCE
+68,Responsible low-code design — mechanism map,ARCH
+69,Responsible low-code design — service decision matrix,MODEL
+70,Responsible low-code design — runnable configuration,CODE
+71,Responsible low-code design — metric evidence,FORMULA
+72,Responsible low-code design — failure diagnosis,EVIDENCE
+73,Responsible low-code design — evidence chain,EVIDENCE
+74,Responsible low-code design — exam decision,CASE
+75,"Activity 16 evidence — Investigate Drift, Bias and an ML Incident",EVIDENCE
+76,"Cost, latency and availability architecture — mechanism map",ARCH
+77,"Cost, latency and availability architecture — service decision matrix",MODEL
+78,"Cost, latency and availability architecture — runnable configuration",CODE
+79,"Cost, latency and availability architecture — metric evidence",FORMULA
+80,"Cost, latency and availability architecture — failure diagnosis",EVIDENCE
+81,"Cost, latency and availability architecture — evidence chain",EVIDENCE
+82,"Cost, latency and availability architecture — exam decision",CASE
+83,Activity 02 evidence — Draft an ML Architecture Decision Record,EVIDENCE
+84,Domain 2: Collaborating to manage data and models,ADMIN
+85,Data organization by modality — mechanism map,ARCH
+86,Data organization by modality — service decision matrix,MODEL
+87,Data organization by modality — runnable configuration,CODE
+88,Data organization by modality — metric evidence,FORMULA
+89,Data organization by modality — failure diagnosis,EVIDENCE
+90,Data organization by modality — evidence chain,EVIDENCE
+91,Data organization by modality — exam decision,CASE
+92,Activity 06 evidence — Build a Data Quality and Feature Pipeline,EVIDENCE
+93,Preprocessing tool selection — mechanism map,ARCH
+94,Preprocessing tool selection — service decision matrix,MODEL
+95,Preprocessing tool selection — runnable configuration,CODE
+96,Preprocessing tool selection — metric evidence,FORMULA
+97,Preprocessing tool selection — failure diagnosis,EVIDENCE
+98,Preprocessing tool selection — evidence chain,EVIDENCE
+99,Preprocessing tool selection — exam decision,CASE
+100,Activity 06 evidence — Build a Data Quality and Feature Pipeline,EVIDENCE
+101,Feature engineering and selection — mechanism map,ARCH
+102,Feature engineering and selection — service decision matrix,MODEL
+103,Feature engineering and selection — runnable configuration,CODE
+104,Feature engineering and selection — metric evidence,FORMULA
+105,Feature engineering and selection — failure diagnosis,EVIDENCE
+106,Feature engineering and selection — evidence chain,EVIDENCE
+107,Feature engineering and selection — exam decision,CASE
+108,Activity 06 evidence — Build a Data Quality and Feature Pipeline,EVIDENCE
+109,Feature Store architecture — mechanism map,ARCH
+110,Feature Store architecture — service decision matrix,MODEL
+111,Feature Store architecture — runnable configuration,CODE
+112,Feature Store architecture — metric evidence,FORMULA
+113,Feature Store architecture — failure diagnosis,EVIDENCE
+114,Feature Store architecture — evidence chain,EVIDENCE
+115,Feature Store architecture — exam decision,CASE
+116,Activity 11 evidence — Verify Feature Store Point-in-Time Parity,EVIDENCE
+117,Privacy and sensitive-data controls — mechanism map,ARCH
+118,Privacy and sensitive-data controls — service decision matrix,MODEL
+119,Privacy and sensitive-data controls — runnable configuration,CODE
+120,Privacy and sensitive-data controls — metric evidence,FORMULA
+121,Privacy and sensitive-data controls — failure diagnosis,EVIDENCE
+122,Privacy and sensitive-data controls — evidence chain,EVIDENCE
+123,Privacy and sensitive-data controls — exam decision,CASE
+124,Activity 01 evidence — Create a Safe Google Cloud Training Environment,EVIDENCE
+125,Secure Workbench and Colab Enterprise — mechanism map,ARCH
+126,Secure Workbench and Colab Enterprise — service decision matrix,MODEL
+127,Secure Workbench and Colab Enterprise — runnable configuration,CODE
+128,Secure Workbench and Colab Enterprise — metric evidence,FORMULA
+129,Secure Workbench and Colab Enterprise — failure diagnosis,EVIDENCE
+130,Secure Workbench and Colab Enterprise — evidence chain,EVIDENCE
+131,Secure Workbench and Colab Enterprise — exam decision,CASE
+132,Activity 01 evidence — Create a Safe Google Cloud Training Environment,EVIDENCE
+133,Experiment tracking and lineage — mechanism map,ARCH
+134,Experiment tracking and lineage — service decision matrix,MODEL
+135,Experiment tracking and lineage — runnable configuration,CODE
+136,Experiment tracking and lineage — metric evidence,FORMULA
+137,Experiment tracking and lineage — failure diagnosis,EVIDENCE
+138,Experiment tracking and lineage — evidence chain,EVIDENCE
+139,Experiment tracking and lineage — exam decision,CASE
+140,Activity 09 evidence — Analyze Vertex AI Hyperparameter Trials,EVIDENCE
+141,Predictive and gen AI evaluation — mechanism map,ARCH
+142,Predictive and gen AI evaluation — service decision matrix,MODEL
+143,Predictive and gen AI evaluation — runnable configuration,CODE
+144,Predictive and gen AI evaluation — metric evidence,FORMULA
+145,Predictive and gen AI evaluation — failure diagnosis,EVIDENCE
+146,Predictive and gen AI evaluation — evidence chain,EVIDENCE
+147,Predictive and gen AI evaluation — exam decision,CASE
+148,"Activity 16 evidence — Investigate Drift, Bias and an ML Incident",EVIDENCE
+149,Domain 3: Scaling prototypes into ML models,ADMIN
+150,Model type and product decision — mechanism map,ARCH
+151,Model type and product decision — service decision matrix,MODEL
+152,Model type and product decision — runnable configuration,CODE
+153,Model type and product decision — metric evidence,FORMULA
+154,Model type and product decision — failure diagnosis,EVIDENCE
+155,Model type and product decision — evidence chain,EVIDENCE
+156,Model type and product decision — exam decision,CASE
+157,Activity 02 evidence — Draft an ML Architecture Decision Record,EVIDENCE
+158,Training data ingestion — mechanism map,ARCH
+159,Training data ingestion — service decision matrix,MODEL
+160,Training data ingestion — runnable configuration,CODE
+161,Training data ingestion — metric evidence,FORMULA
+162,Training data ingestion — failure diagnosis,EVIDENCE
+163,Training data ingestion — evidence chain,EVIDENCE
+164,Training data ingestion — exam decision,CASE
+165,Activity 10 evidence — Plan Distributed PyTorch GPU Training,EVIDENCE
+166,TensorFlow and Keras training — mechanism map,ARCH
+167,TensorFlow and Keras training — service decision matrix,MODEL
+168,TensorFlow and Keras training — runnable configuration,CODE
+169,TensorFlow and Keras training — metric evidence,FORMULA
+170,TensorFlow and Keras training — failure diagnosis,EVIDENCE
+171,TensorFlow and Keras training — evidence chain,EVIDENCE
+172,TensorFlow and Keras training — exam decision,CASE
+173,Activity 07 evidence — Train a TensorFlow/Keras Model,EVIDENCE
+174,Vertex AI custom training — mechanism map,ARCH
+175,Vertex AI custom training — service decision matrix,MODEL
+176,Vertex AI custom training — runnable configuration,CODE
+177,Vertex AI custom training — metric evidence,FORMULA
+178,Vertex AI custom training — failure diagnosis,EVIDENCE
+179,Vertex AI custom training — evidence chain,EVIDENCE
+180,Vertex AI custom training — exam decision,CASE
+181,Activity 08 evidence — Package a Vertex AI Custom Training Job,EVIDENCE
+182,Hyperparameter tuning — mechanism map,ARCH
+183,Hyperparameter tuning — service decision matrix,MODEL
+184,Hyperparameter tuning — runnable configuration,CODE
+185,Hyperparameter tuning — metric evidence,FORMULA
+186,Hyperparameter tuning — failure diagnosis,EVIDENCE
+187,Hyperparameter tuning — evidence chain,EVIDENCE
+188,Hyperparameter tuning — exam decision,CASE
+189,Activity 09 evidence — Analyze Vertex AI Hyperparameter Trials,EVIDENCE
+190,Foundation model fine-tuning — mechanism map,ARCH
+191,Foundation model fine-tuning — service decision matrix,MODEL
+192,Foundation model fine-tuning — runnable configuration,CODE
+193,Foundation model fine-tuning — metric evidence,FORMULA
+194,Foundation model fine-tuning — failure diagnosis,EVIDENCE
+195,Foundation model fine-tuning — evidence chain,EVIDENCE
+196,Foundation model fine-tuning — exam decision,CASE
+197,"Activity 16 evidence — Investigate Drift, Bias and an ML Incident",EVIDENCE
+198,"CPU, GPU and TPU selection — mechanism map",ARCH
+199,"CPU, GPU and TPU selection — service decision matrix",MODEL
+200,"CPU, GPU and TPU selection — runnable configuration",CODE
+201,"CPU, GPU and TPU selection — metric evidence",FORMULA
+202,"CPU, GPU and TPU selection — failure diagnosis",EVIDENCE
+203,"CPU, GPU and TPU selection — evidence chain",EVIDENCE
+204,"CPU, GPU and TPU selection — exam decision",CASE
+205,Activity 10 evidence — Plan Distributed PyTorch GPU Training,EVIDENCE
+206,Distributed training — mechanism map,ARCH
+207,Distributed training — service decision matrix,MODEL
+208,Distributed training — runnable configuration,CODE
+209,Distributed training — metric evidence,FORMULA
+210,Distributed training — failure diagnosis,EVIDENCE
+211,Distributed training — evidence chain,EVIDENCE
+212,Distributed training — exam decision,CASE
+213,Activity 10 evidence — Plan Distributed PyTorch GPU Training,EVIDENCE
+214,Domain 4: Serving and scaling models,ADMIN
+215,Batch versus online inference — mechanism map,ARCH
+216,Batch versus online inference — service decision matrix,MODEL
+217,Batch versus online inference — runnable configuration,CODE
+218,Batch versus online inference — metric evidence,FORMULA
+219,Batch versus online inference — failure diagnosis,EVIDENCE
+220,Batch versus online inference — evidence chain,EVIDENCE
+221,Batch versus online inference — exam decision,CASE
+222,Activity 12 evidence — Register and Canary a Model Version,EVIDENCE
+223,Prebuilt and custom serving containers — mechanism map,ARCH
+224,Prebuilt and custom serving containers — service decision matrix,MODEL
+225,Prebuilt and custom serving containers — runnable configuration,CODE
+226,Prebuilt and custom serving containers — metric evidence,FORMULA
+227,Prebuilt and custom serving containers — failure diagnosis,EVIDENCE
+228,Prebuilt and custom serving containers — evidence chain,EVIDENCE
+229,Prebuilt and custom serving containers — exam decision,CASE
+230,Activity 13 evidence — Serve a Model on Cloud Run,EVIDENCE
+231,Model Registry and versioning — mechanism map,ARCH
+232,Model Registry and versioning — service decision matrix,MODEL
+233,Model Registry and versioning — runnable configuration,CODE
+234,Model Registry and versioning — metric evidence,FORMULA
+235,Model Registry and versioning — failure diagnosis,EVIDENCE
+236,Model Registry and versioning — evidence chain,EVIDENCE
+237,Model Registry and versioning — exam decision,CASE
+238,Activity 12 evidence — Register and Canary a Model Version,EVIDENCE
+239,Canary and A/B rollout — mechanism map,ARCH
+240,Canary and A/B rollout — service decision matrix,MODEL
+241,Canary and A/B rollout — runnable configuration,CODE
+242,Canary and A/B rollout — metric evidence,FORMULA
+243,Canary and A/B rollout — failure diagnosis,EVIDENCE
+244,Canary and A/B rollout — evidence chain,EVIDENCE
+245,Canary and A/B rollout — exam decision,CASE
+246,Activity 12 evidence — Register and Canary a Model Version,EVIDENCE
+247,Inference preprocessing and postprocessing — mechanism map,ARCH
+248,Inference preprocessing and postprocessing — service decision matrix,MODEL
+249,Inference preprocessing and postprocessing — runnable configuration,CODE
+250,Inference preprocessing and postprocessing — metric evidence,FORMULA
+251,Inference preprocessing and postprocessing — failure diagnosis,EVIDENCE
+252,Inference preprocessing and postprocessing — evidence chain,EVIDENCE
+253,Inference preprocessing and postprocessing — exam decision,CASE
+254,Activity 13 evidence — Serve a Model on Cloud Run,EVIDENCE
+255,Public and private endpoints — mechanism map,ARCH
+256,Public and private endpoints — service decision matrix,MODEL
+257,Public and private endpoints — runnable configuration,CODE
+258,Public and private endpoints — metric evidence,FORMULA
+259,Public and private endpoints — failure diagnosis,EVIDENCE
+260,Public and private endpoints — evidence chain,EVIDENCE
+261,Public and private endpoints — exam decision,CASE
+262,Activity 12 evidence — Register and Canary a Model Version,EVIDENCE
+263,Autoscaling and serving hardware — mechanism map,ARCH
+264,Autoscaling and serving hardware — service decision matrix,MODEL
+265,Autoscaling and serving hardware — runnable configuration,CODE
+266,Autoscaling and serving hardware — metric evidence,FORMULA
+267,Autoscaling and serving hardware — failure diagnosis,EVIDENCE
+268,Autoscaling and serving hardware — evidence chain,EVIDENCE
+269,Autoscaling and serving hardware — exam decision,CASE
+270,Activity 13 evidence — Serve a Model on Cloud Run,EVIDENCE
+271,Cloud Run and GKE serving — mechanism map,ARCH
+272,Cloud Run and GKE serving — service decision matrix,MODEL
+273,Cloud Run and GKE serving — runnable configuration,CODE
+274,Cloud Run and GKE serving — metric evidence,FORMULA
+275,Cloud Run and GKE serving — failure diagnosis,EVIDENCE
+276,Cloud Run and GKE serving — evidence chain,EVIDENCE
+277,Cloud Run and GKE serving — exam decision,CASE
+278,Activity 13 evidence — Serve a Model on Cloud Run,EVIDENCE
+279,Domain 5: Automating and orchestrating ML pipelines,ADMIN
+280,Pipeline component contracts — mechanism map,ARCH
+281,Pipeline component contracts — service decision matrix,MODEL
+282,Pipeline component contracts — runnable configuration,CODE
+283,Pipeline component contracts — metric evidence,FORMULA
+284,Pipeline component contracts — failure diagnosis,EVIDENCE
+285,Pipeline component contracts — evidence chain,EVIDENCE
+286,Pipeline component contracts — exam decision,CASE
+287,Activity 14 evidence — Compile a Vertex AI Pipeline,EVIDENCE
+288,Vertex AI Pipelines and Kubeflow — mechanism map,ARCH
+289,Vertex AI Pipelines and Kubeflow — service decision matrix,MODEL
+290,Vertex AI Pipelines and Kubeflow — runnable configuration,CODE
+291,Vertex AI Pipelines and Kubeflow — metric evidence,FORMULA
+292,Vertex AI Pipelines and Kubeflow — failure diagnosis,EVIDENCE
+293,Vertex AI Pipelines and Kubeflow — evidence chain,EVIDENCE
+294,Vertex AI Pipelines and Kubeflow — exam decision,CASE
+295,Activity 14 evidence — Compile a Vertex AI Pipeline,EVIDENCE
+296,Cloud Composer and Airflow — mechanism map,ARCH
+297,Cloud Composer and Airflow — service decision matrix,MODEL
+298,Cloud Composer and Airflow — runnable configuration,CODE
+299,Cloud Composer and Airflow — metric evidence,FORMULA
+300,Cloud Composer and Airflow — failure diagnosis,EVIDENCE
+301,Cloud Composer and Airflow — evidence chain,EVIDENCE
+302,Cloud Composer and Airflow — exam decision,CASE
+303,Activity 14 evidence — Compile a Vertex AI Pipeline,EVIDENCE
+304,Ray on Vertex AI — mechanism map,ARCH
+305,Ray on Vertex AI — service decision matrix,MODEL
+306,Ray on Vertex AI — runnable configuration,CODE
+307,Ray on Vertex AI — metric evidence,FORMULA
+308,Ray on Vertex AI — failure diagnosis,EVIDENCE
+309,Ray on Vertex AI — evidence chain,EVIDENCE
+310,Ray on Vertex AI — exam decision,CASE
+311,Activity 14 evidence — Compile a Vertex AI Pipeline,EVIDENCE
+312,Training-serving preprocessing parity — mechanism map,ARCH
+313,Training-serving preprocessing parity — service decision matrix,MODEL
+314,Training-serving preprocessing parity — runnable configuration,CODE
+315,Training-serving preprocessing parity — metric evidence,FORMULA
+316,Training-serving preprocessing parity — failure diagnosis,EVIDENCE
+317,Training-serving preprocessing parity — evidence chain,EVIDENCE
+318,Training-serving preprocessing parity — exam decision,CASE
+319,Activity 11 evidence — Verify Feature Store Point-in-Time Parity,EVIDENCE
+320,Retraining policy — mechanism map,ARCH
+321,Retraining policy — service decision matrix,MODEL
+322,Retraining policy — runnable configuration,CODE
+323,Retraining policy — metric evidence,FORMULA
+324,Retraining policy — failure diagnosis,EVIDENCE
+325,Retraining policy — evidence chain,EVIDENCE
+326,Retraining policy — exam decision,CASE
+327,"Activity 16 evidence — Investigate Drift, Bias and an ML Incident",EVIDENCE
+328,CI/CD/CT with Cloud Build — mechanism map,ARCH
+329,CI/CD/CT with Cloud Build — service decision matrix,MODEL
+330,CI/CD/CT with Cloud Build — runnable configuration,CODE
+331,CI/CD/CT with Cloud Build — metric evidence,FORMULA
+332,CI/CD/CT with Cloud Build — failure diagnosis,EVIDENCE
+333,CI/CD/CT with Cloud Build — evidence chain,EVIDENCE
+334,CI/CD/CT with Cloud Build — exam decision,CASE
+335,Activity 15 evidence — Design an ML CI/CD/CT Release,EVIDENCE
+336,Pipeline governance and reproducibility — mechanism map,ARCH
+337,Pipeline governance and reproducibility — service decision matrix,MODEL
+338,Pipeline governance and reproducibility — runnable configuration,CODE
+339,Pipeline governance and reproducibility — metric evidence,FORMULA
+340,Pipeline governance and reproducibility — failure diagnosis,EVIDENCE
+341,Pipeline governance and reproducibility — evidence chain,EVIDENCE
+342,Pipeline governance and reproducibility — exam decision,CASE
+343,Activity 15 evidence — Design an ML CI/CD/CT Release,EVIDENCE
+344,Domain 6: Monitoring AI solutions,ADMIN
+345,AI security and Model Armor — mechanism map,ARCH
+346,AI security and Model Armor — service decision matrix,MODEL
+347,AI security and Model Armor — runnable configuration,CODE
+348,AI security and Model Armor — metric evidence,FORMULA
+349,AI security and Model Armor — failure diagnosis,EVIDENCE
+350,AI security and Model Armor — evidence chain,EVIDENCE
+351,AI security and Model Armor — exam decision,CASE
+352,"Activity 16 evidence — Investigate Drift, Bias and an ML Incident",EVIDENCE
+353,Responsible AI and bias monitoring — mechanism map,ARCH
+354,Responsible AI and bias monitoring — service decision matrix,MODEL
+355,Responsible AI and bias monitoring — runnable configuration,CODE
+356,Responsible AI and bias monitoring — metric evidence,FORMULA
+357,Responsible AI and bias monitoring — failure diagnosis,EVIDENCE
+358,Responsible AI and bias monitoring — evidence chain,EVIDENCE
+359,Responsible AI and bias monitoring — exam decision,CASE
+360,"Activity 16 evidence — Investigate Drift, Bias and an ML Incident",EVIDENCE
+361,Explainability and feature attribution — mechanism map,ARCH
+362,Explainability and feature attribution — service decision matrix,MODEL
+363,Explainability and feature attribution — runnable configuration,CODE
+364,Explainability and feature attribution — metric evidence,FORMULA
+365,Explainability and feature attribution — failure diagnosis,EVIDENCE
+366,Explainability and feature attribution — evidence chain,EVIDENCE
+367,Explainability and feature attribution — exam decision,CASE
+368,"Activity 16 evidence — Investigate Drift, Bias and an ML Incident",EVIDENCE
+369,"Data drift, skew and concept drift — mechanism map",ARCH
+370,"Data drift, skew and concept drift — service decision matrix",MODEL
+371,"Data drift, skew and concept drift — runnable configuration",CODE
+372,"Data drift, skew and concept drift — metric evidence",FORMULA
+373,"Data drift, skew and concept drift — failure diagnosis",EVIDENCE
+374,"Data drift, skew and concept drift — evidence chain",EVIDENCE
+375,"Data drift, skew and concept drift — exam decision",CASE
+376,"Activity 16 evidence — Investigate Drift, Bias and an ML Incident",EVIDENCE
+377,Gen AI evaluation in production — mechanism map,ARCH
+378,Gen AI evaluation in production — service decision matrix,MODEL
+379,Gen AI evaluation in production — runnable configuration,CODE
+380,Gen AI evaluation in production — metric evidence,FORMULA
+381,Gen AI evaluation in production — failure diagnosis,EVIDENCE
+382,Gen AI evaluation in production — evidence chain,EVIDENCE
+383,Gen AI evaluation in production — exam decision,CASE
+384,"Activity 16 evidence — Investigate Drift, Bias and an ML Incident",EVIDENCE
+385,"SLOs, logs and alerts — mechanism map",ARCH
+386,"SLOs, logs and alerts — service decision matrix",MODEL
+387,"SLOs, logs and alerts — runnable configuration",CODE
+388,"SLOs, logs and alerts — metric evidence",FORMULA
+389,"SLOs, logs and alerts — failure diagnosis",EVIDENCE
+390,"SLOs, logs and alerts — evidence chain",EVIDENCE
+391,"SLOs, logs and alerts — exam decision",CASE
+392,"Activity 16 evidence — Investigate Drift, Bias and an ML Incident",EVIDENCE
+393,Incident troubleshooting — mechanism map,ARCH
+394,Incident troubleshooting — service decision matrix,MODEL
+395,Incident troubleshooting — runnable configuration,CODE
+396,Incident troubleshooting — metric evidence,FORMULA
+397,Incident troubleshooting — failure diagnosis,EVIDENCE
+398,Incident troubleshooting — evidence chain,EVIDENCE
+399,Incident troubleshooting — exam decision,CASE
+400,"Activity 16 evidence — Investigate Drift, Bias and an ML Incident",EVIDENCE
+401,Cost and performance optimization — mechanism map,ARCH
+402,Cost and performance optimization — service decision matrix,MODEL
+403,Cost and performance optimization — runnable configuration,CODE
+404,Cost and performance optimization — metric evidence,FORMULA
+405,Cost and performance optimization — failure diagnosis,EVIDENCE
+406,Cost and performance optimization — evidence chain,EVIDENCE
+407,Cost and performance optimization — exam decision,CASE
+408,"Activity 16 evidence — Investigate Drift, Bias and an ML Incident",EVIDENCE
+409,Exam Decision Checklist,ADMIN
+410,Legacy v7 Coverage Preserved,ADMIN
+411,Course Achievement Evidence,ADMIN
+412,Assessment,ADMIN
+413,Assessment Flow — close,ARCH
+414,Digital Attendance (Assessment),ADMIN
+415,Thank You,ADMIN
